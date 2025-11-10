@@ -1,0 +1,88 @@
+h1, h2 {
+    color: #875858;
+    background-color: #f8ece1;
+    font-size: 36px;
+    font-family: 'Gambetta';
+    text-align: center;
+}
+
+
+p, ul {
+    color: #9f4848;
+    font-size: 26px;
+    font-family: 'Georgia';
+}
+
+p {
+  text-align: center;
+}
+
+ul {
+  text-align: justify;
+}
+
+a {
+  display: block;
+  text-align: center;
+  color: #e0a0a4
+}
+
+a:hover {
+  color: #422e2e
+}
+
+img {
+    border: 5px solid #875858;
+}
+
+.pilt-container {
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f9f9f9;
+}
+
+th {
+    background-color: #a88183;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+body.avaleht {
+  background-image: url("https://64.media.tumblr.com/fab294986abadf24cea1b1c4816d0b7a/fd90c49abcf63639-ec/s1280x1920/b6ca3bbb86d3b5fa79379cb7e30ac52abd9daa81.jpg");
+  background-size: cover;
+  background-position: center;   
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+}
+
+body.teine_leht {
+  background-image: url("https://wallpapercave.com/wp/wp8763080.jpg");
+  background-size: cover;
+  background-position: center;   
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+}
+
+.kaks_tulpa {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+.tulp {
+  flex: 1;
+}
+
